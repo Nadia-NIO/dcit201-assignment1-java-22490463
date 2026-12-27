@@ -1,3 +1,6 @@
+// Name: Nadia Ibrahim Olabimpe
+//  Student ID: 22490463
+//  Question: 2 - Inheritance
 public class Vehicle{
     private final String registrationNumber;
     private final int capacity;

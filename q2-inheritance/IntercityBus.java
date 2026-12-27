@@ -1,5 +1,3 @@
-
-
 // Name: Ibrahim Nadia Olabimpe
 //Student ID: 22490463
 // Question: 2 - Inheritance
